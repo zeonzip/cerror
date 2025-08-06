@@ -6,6 +6,8 @@ repository = "https://github.com/zeonzip/cerror"
 description = "Library providing a performant, safe, and static contextual error system."
 documentation = "https://docs.rs/cerror"
 readme = "README.md"
+license-file = "LICENSE"
+license = "Apache 2.0"
 
 [dependencies]
 heapless = { version = "0.8.0", optional = true }
